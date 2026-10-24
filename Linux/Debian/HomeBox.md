@@ -40,3 +40,11 @@ docker compose up -d
 ```
 
 Ref: https://homebox.software/en/quick-start/install/#docker-compose
+
+## Update
+
+```sh
+docker compose pull
+docker compose stop
+docker compose up -d
+```
