@@ -10,9 +10,14 @@
 systemctl enable tailscale-wait-online.service
 ```
 
-2. Add the service as both `Requires` and `After` in the service definition you want to start when the Tailscale network interface is ready. e.g. `/usr/lib/systemd/system/apache2.service`:
+2. Override both `Requires` and `After` in the service definition you want to start when the Tailscale network interface is ready. e.g.
+
+```sh
+SYSTEMD_EDITOR=vim systemctl edit apache2.service
+```
 
 ```ini
+[Unit]
 Requires=tailscale-wait-online.service
 After=network.target remote-fs.target nss-lookup.target tailscale-wait-online.service
 ```
