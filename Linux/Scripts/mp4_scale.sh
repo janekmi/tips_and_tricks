@@ -12,7 +12,7 @@ output_dir=${2:-"$input_dir/scaled"}
 
 mkdir -p -- "$output_dir"
 
-files=("$input_dir"/*.mp4)
+files=("$input_dir"/*.mp4 "$input_dir"/*.MP4)
 if ((${#files[@]} == 0)); then
   echo "No .mp4 files found in: $input_dir" >&2
   exit 1
