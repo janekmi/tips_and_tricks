@@ -23,6 +23,8 @@ for file in "$dir"/*; do
         timestamp="${BASH_REMATCH[1]}-${BASH_REMATCH[2]}-${BASH_REMATCH[3]} ${BASH_REMATCH[4]}:${BASH_REMATCH[5]}:${BASH_REMATCH[6]}"
     elif [[ $name =~ ^IMG-([0-9]{4})([0-9]{2})([0-9]{2})-WA[0-9]+\.jpg$ ]]; then
         timestamp="${BASH_REMATCH[1]}-${BASH_REMATCH[2]}-${BASH_REMATCH[3]} 00:00:00"
+    elif [[ $name =~ ^signal-([0-9]{4})-([0-9]{2})-([0-9]{2})-([0-9]{2})-([0-9]{2})-([0-9]{2})-([0-9]{3})(-[0-9]+)?\.(jpg|png|mp4)$ ]]; then
+        timestamp="${BASH_REMATCH[1]}-${BASH_REMATCH[2]}-${BASH_REMATCH[3]} ${BASH_REMATCH[4]}:${BASH_REMATCH[5]}:${BASH_REMATCH[6]}.${BASH_REMATCH[7]}"
     else
         continue
     fi
