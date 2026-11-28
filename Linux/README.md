@@ -3,6 +3,7 @@
 - [Debian](Debian/)
 - [GnuCash](GnuCash.md)
 - [Scripts](Scripts/)
+- [Ubuntu](Ubuntu/)
 
 ---
 
