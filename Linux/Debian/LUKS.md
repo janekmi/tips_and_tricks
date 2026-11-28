@@ -30,3 +30,10 @@ Now you can open and mount it directly from GUI or configure an automount.
 - Ref: https://packages.debian.org/search?searchon=names&keywords=systemd-cryptsetup
 
 > **Note**: Make sure to install systemd-crypto.
+
+
+## Force ext4 to initialize
+
+```sh
+mount -o remount,init_itable=0 /media/jelly/38519879-a22a-4e9a-be33-98cd348e286f
+```
