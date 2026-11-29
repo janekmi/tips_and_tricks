@@ -7,6 +7,7 @@
 - [GeoPulse](GeoPulse.md)
 - [HomeBox](HomeBox.md)
 - [LUKS](LUKS.md)
+- [LVM](LVM.md)
 - [ntfy.sh](ntfy.sh.md)
 - [PDF](PDF.md)
 - [PhotoPrism](PhotoPrism.md)
