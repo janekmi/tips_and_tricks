@@ -6,6 +6,7 @@
 - [Debian](Debian.md)
 - [GeoPulse](GeoPulse.md)
 - [HomeBox](HomeBox.md)
+- [Kodi](Kodi.md)
 - [LUKS](LUKS.md)
 - [LVM](LVM.md)
 - [ntfy.sh](ntfy.sh.md)
